@@ -5,3 +5,5 @@ let count = 300;
 while(count-- > 0){
     sun.classList.add("hide");
 }
+
+const y = 3;
