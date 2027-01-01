@@ -12,3 +12,6 @@ let a = 1;
 const b=2;
 var c  = 3;
 console.log(a);
+
+
+console.log("let's see the confflict!! it's gonna be a merge conflcit!! for sure")
